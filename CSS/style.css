@@ -5,18 +5,19 @@
 
 body{
 	font-family: 'PT Sans';
-	color: #f1f1f1;
 	background-color: #cd20ad;
-	background-image: url('assets/pinkTreesPortraitCrop.jpg');
+	background-image: url('/assets/test.png');
 	background-repeat:repeat-x;
-	background-size: cover;
+	background-size:cover;
+	color: #f1f1f1;
 }
 
 h1, h2{
 	text-align: center;
-	font-family: 'PT Sans';
-	text-shadow: 2px 3px 4px #f1f1f1; 
-	font-size: 250%;
+	font-family: 'Handjet';
+	text-shadow: 2px 3px 4px #cd20ad; 
+	letter-spacing: 5px;
+	font-size: 350%;
 }
 
 h3{
@@ -34,6 +35,9 @@ h4{
 	word-spacing: -5%;
 	letter-spacing: -2%;
 	margin:0;
+	color: #f1f1f1;
+} h4:hover{
+	color:#cd20ad;
 }
 
 .portfolioText{
@@ -44,11 +48,23 @@ h4{
 	line-height: normal;
 	display: block;
 	margin: 0;
-	color: #b5b5b5;
+	color: #ffffff;
+}.portfolioText:hover{
+	color:#cd20ad;
 }
 
 .portfolioImages{
 	border-radius: 5%;
+	height: fit-content;
+	margin: auto;
+}
+
+.portfolioImages:hover{
+	border-radius: 10%;
+}
+
+b{
+	text-shadow: 2px 3px 4px #cd20ad32; 
 }
 
 #wrapper{
@@ -71,13 +87,14 @@ h4{
 	border-top:#f1f1f1;
 	border-bottom: #f1f1f1;
 	padding: 1%;
-	display: block; /* see documentation for "display" !*/
-	margin-left: auto; /* centers the element */
-	margin-right: auto; /* centers the element */
+	display: block; 
+	margin-left: auto; 
+	margin-right: auto; 
 }
 
 img{
 	width:100%; /*takes up 100% of the wrapper*/
+	border-radius: 10px;
 }
 
 p{
@@ -93,6 +110,8 @@ a{
 	color: #b5b5b5;
 	font-family: 'PT Sans';
 	font-size: large;
+} a:hover{
+	color:#cd20ad;
 }
 
 #page-container {
@@ -100,45 +119,88 @@ a{
 	min-height: 100vh;
   }
   
-  #content-wrap {
-	padding-bottom: 2.5rem;    /* Footer height */
-  }
+#content-wrap {
+	padding-bottom: 2.5rem;   
+}
 
 #boldpara{
 	font-weight:bold; 
 }
 
-#fronttext{
-	width:70%;
+#fronttextbox{
+	background: rgba(255, 255, 255, 0.05);
+	border-radius: 16px;
+	box-shadow: 0px 0px 4px #cd20ad21;
+	backdrop-filter: blur(5px);
+	-webkit-backdrop-filter: blur(5px);
+	width: 60%;
+	padding: 1%;
+	margin: auto;
+	z-index: 1;
 }
 
-.card {
-    width: 400px;
-    height: 270px;
+.glass{
+	background-color: rgba(255, 255, 255, 0.05);
+	border-radius: 16px;
+	box-shadow: 0px 0px 4px #cd20ad21;
+	backdrop-filter: blur(5px);
+	-webkit-backdrop-filter: blur(5px);
+	padding: 0.5% 2% 0.5% 2%;
+}
+
+.backgroundImage{
+	width: 15%;
     background-size: cover;
-    border-radius: 30px;
-    cursor: grab;
+    border-radius: 10px;
     position: absolute;
-    cursor: url("assets/claw.png"), pointer;
+	z-index: 0;
+}.backgroundImage:hover{
+	border-radius: 20px;
 }
 
-/*STYLING THE NAVIGATION BAR*/
 nav{
-	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
 	text-align: center;
-	color: #d2d2d2;
-	font-family: 'PT Sans';
-	margin-left: auto;
-	margin-right: auto;
+	justify-content: right;
+}
+
+nav a:hover {
+	color: #cd20ad;
+}
+
+nav a, .up a {
+	color: #f1f1f1;
+	text-shadow: #6c6c6c;
 	display: block;
-	padding-left: 2px;
+	margin: 10px;
+	padding: 10px 50px 10px 50px;
+	font-size: 25px;
+} 
+
+nav h2:hover{
+	color: #cd20ad;
 }
-/* Style the header */
-.header {
-	padding: 10px 16px;
-	z-index:100;
-	font-size: large;
+
+header {
+	font-size: 30px;
+	margin: 10px;
+	display:flex;
+	justify-content: space-between;
+	font-family: 'PT Sans';
+	font-weight: normal;
+	max-width: calc(100% - 20px);
+	background: rgba(255, 255, 255, 0.2);
+	border-radius: 16px;
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(5px);
+	-webkit-backdrop-filter: blur(5px);
+	border: 1px solid #cd20ad6d;
+	padding: 5px 50px 5px 50px;
+	z-index: 5;
 }
+
+header div { margin: 20px 10px 0 20px; }
 
 /* Page content */
 .content {
@@ -239,8 +301,6 @@ iframe {
 	width: 100%;
   }
 
-
-
   div.rightGal {
 	margin: 5px;
 	float: right;
@@ -294,8 +354,9 @@ div.tags{
 	float: left;
 	width: 33.33%;
 	padding: 3%;
-  }
-
+} .column:hover {
+	color:#cd20ad;
+}
 
 .column2 {
 	margin:auto;
@@ -323,7 +384,7 @@ div.tags{
 div.grid{
 	margin-left:auto;
 	margin-right:auto;
-	width: 80%;
+	width: 90%;
 	margin-left: auto;
 	margin-right: auto;
 	display: block;
@@ -395,6 +456,27 @@ div.zines{
 }
 
 @media only screen and (max-width: 600px) {
+	header { flex-wrap:nowrap; display: block;}
+	header h2 { margin-left: -80%; letter-spacing: 0.1px;}
+	nav a {
+		margin-top: -13%;
+		padding: 0px 3px 0px 0px;;
+		font-size: 23px;
+	}
+
+	.portfolioImages{
+		width:100%;
+	}
+
+	.backgroundImage{
+		opacity: 0%; 
+		z-index: -1;
+	}
+
+	#fronttextbox{
+		width: 80%;
+	}
+
 	.overlay {
 		position: block;
 		top: 0;
