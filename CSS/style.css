@@ -10,6 +10,7 @@ body{
 	background-repeat:repeat-x;
 	background-size:cover;
 	color: #f1f1f1;
+	cursor: url("/assets/cursor/cursor.png"), pointer;
 }
 
 h1, h2{
@@ -21,9 +22,17 @@ h1, h2{
 }
 
 h3{
-	font-size:17px;
+	text-align: center;
+	font-size:x-large;
+	font-family: 'PT Sans';
 	display: block;
-	width: 100%;
+	font-weight:bold; 
+	word-spacing: -5%;
+	margin:0;
+	color: #f1f1f1;
+	font-family: handjet;
+	letter-spacing: 1px;
+	text-align: left;
 }
 
 h4{
@@ -33,9 +42,11 @@ h4{
 	display: block;
 	font-weight:bold; 
 	word-spacing: -5%;
-	letter-spacing: -2%;
 	margin:0;
 	color: #f1f1f1;
+	font-family: handjet;
+	letter-spacing: 1px;
+	margin-top: -5%;
 } h4:hover{
 	color:#cd20ad;
 }
@@ -54,13 +65,15 @@ h4{
 }
 
 .portfolioImages{
+	width: 80%;
 	border-radius: 5%;
-	height: fit-content;
+	display: block;
 	margin: auto;
 }
 
 .portfolioImages:hover{
-	border-radius: 10%;
+	border-radius: 7%;
+	filter:brightness(115%) saturate(120%);
 }
 
 b{
@@ -107,9 +120,10 @@ p{
 
 a{
 	text-decoration: none;
-	color: #b5b5b5;
+	color: #f1f1f1;
 	font-family: 'PT Sans';
 	font-size: large;
+	cursor: url("/assets/cursor/clicked.png"), pointer;
 } a:hover{
 	color:#cd20ad;
 }
@@ -133,18 +147,35 @@ a{
 	box-shadow: 0px 0px 4px #cd20ad21;
 	backdrop-filter: blur(5px);
 	-webkit-backdrop-filter: blur(5px);
-	width: 60%;
-	padding: 1%;
-	margin: auto;
-	z-index: 1;
+	width: 100%;
+	padding: 1% 2% 2% 2%;
+	z-index: 1; 
+	display: flex;
+}
+
+.grid3 {
+	display: grid;
+	grid-template-columns:20% 80%;
+}.grid3 h1,h2{
+	text-align: left;
+	padding: 0% 0% 0% 2%; 
+}.grid3 img{
+	width: 100%;
+	display: flex;
+	text-align: right;
+	margin-left: 5%;
+	margin-top: 15%;
+}
+
+.item {
+	width: 100%;
+	padding: 0% 4% 0% 4%;
 }
 
 .glass{
 	background-color: rgba(255, 255, 255, 0.05);
 	border-radius: 16px;
 	box-shadow: 0px 0px 4px #cd20ad21;
-	backdrop-filter: blur(5px);
-	-webkit-backdrop-filter: blur(5px);
 	padding: 0.5% 2% 0.5% 2%;
 }
 
@@ -184,11 +215,9 @@ nav h2:hover{
 
 header {
 	font-size: 30px;
-	margin: 10px;
+	margin: 15px;
 	display:flex;
 	justify-content: space-between;
-	font-family: 'PT Sans';
-	font-weight: normal;
 	max-width: calc(100% - 20px);
 	background: rgba(255, 255, 255, 0.2);
 	border-radius: 16px;
@@ -196,7 +225,7 @@ header {
 	backdrop-filter: blur(5px);
 	-webkit-backdrop-filter: blur(5px);
 	border: 1px solid #cd20ad6d;
-	padding: 5px 50px 5px 50px;
+	padding: 5px 30px 5px 30px;
 	z-index: 5;
 }
 
@@ -285,6 +314,10 @@ iframe {
 	text-align: center; 
 	margin: auto;
 	display:block;
+	font-family: handjet;
+	letter-spacing: 2px;
+	text-shadow: 2px 1px 1px #2c2c2c; 
+	margin-top: -2%;
 }
 
   div.gallery {
@@ -354,9 +387,8 @@ div.tags{
 	float: left;
 	width: 33.33%;
 	padding: 3%;
-} .column:hover {
-	color:#cd20ad;
-}
+	display: block;
+} 
 
 .column2 {
 	margin:auto;
@@ -422,8 +454,12 @@ div.grid2{
 
 div.logos{
 	width:20%; 
-	margin-left: auto;
 	display: flex;
+	margin: auto;
+} div.logos img{
+	padding: 25%;
+} div.logos img:hover{
+	filter:invert(25%) sepia(96%) saturate(5488%) hue-rotate(299deg) brightness(91%) contrast(89%);
 }
 
 div.zines{
@@ -457,12 +493,35 @@ div.zines{
 
 @media only screen and (max-width: 600px) {
 	header { flex-wrap:nowrap; display: block;}
-	header h2 { margin-left: -80%; letter-spacing: 0.1px;}
+	
+	header h2 {
+		display: block;
+		text-align: center; 
+		white-space: nowrap;
+	}
+
 	nav a {
-		margin-top: -13%;
 		padding: 0px 3px 0px 0px;;
 		font-size: 23px;
 	}
+
+	nav{
+		text-align: center;
+		flex-wrap: nowrap;
+		justify-content: space-between;
+	}
+	
+	.grid3 {
+	display: grid;
+	grid-template-columns:0% 120%;	
+	}
+
+	.item{
+		margin:auto;
+		width: 100%;
+	}
+
+	#front
 
 	.portfolioImages{
 		width:100%;
@@ -511,10 +570,11 @@ div.zines{
 
 	div.logos{
 		width:40%; 
+		padding: 3%;
 		position: block;
 		margin-left: auto;
 		margin-right: auto;
-		left:20%;
+
 	}
 
 	div.title {
@@ -533,7 +593,9 @@ div.zines{
 		width:80%;
 		margin:auto;
 		column-count: 1;
+		color: #f1f1f1
 	}
+
 	div.grid2{
 		display:block;
 		width:80%;
@@ -555,7 +617,7 @@ div.zines{
 	}
 	  
 	  /* Clear floats after image containers */
-	  .row::after {
+	  .e::after {
 		content: "";
 		clear: both;
 		display: table;
