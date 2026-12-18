@@ -513,16 +513,15 @@ div.zines{
 	}
 	
 	.grid3 {
-	display: grid;
-	grid-template-columns:0% 120%;	
+		display: grid;
+		grid-template-columns:0% 120%;	
+		width: 100%;
 	}
 
 	.item{
 		margin:auto;
 		width: 100%;
 	}
-
-	#front
 
 	.portfolioImages{
 		width:100%;
@@ -534,9 +533,8 @@ div.zines{
 	}
 
 	#fronttextbox{
-		width: 95%;
+		width: 90%;
 		margin-left: -8%;
-		border-radius: 0%;
 	}
 
 	.overlay {
