@@ -144,7 +144,6 @@ a{
 #fronttextbox{
 	background: rgba(255, 255, 255, 0.05);
 	border-radius: 16px;
-
 	width: 100%;
 	padding: 1% 2% 2% 2%;
 	z-index: 1; 
@@ -534,6 +533,8 @@ div.zines{
 		width: 95%;
 		margin: auto;
 		z-index: -1;
+		text-shadow: 2px 3px 4px #3d333b5c; 
+	
 	}
 
 	.overlay {
